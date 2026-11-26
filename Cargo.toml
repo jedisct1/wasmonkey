@@ -5,7 +5,6 @@ version = "0.1.18"
 authors = ["Frank Denis <github@pureftpd.org>"]
 description = "WebAssembly object-file patcher for replacing exported functions with imports from a builtins library"
 license = "ISC"
-homepage = "https://github.com/jedisct1/wasmonkey"
 repository = "https://github.com/jedisct1/wasmonkey"
 categories = ["wasm"]
 edition = "2018"
