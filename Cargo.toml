@@ -8,6 +8,7 @@ license = "ISC"
 repository = "https://github.com/jedisct1/wasmonkey"
 categories = ["wasm"]
 edition = "2018"
+include = ["/src/**/*.rs", "/src/tests/*.wasm", "/README.md"]
 
 [dependencies]
 clap = { version = "3.2.25", default-features = false, features = [
